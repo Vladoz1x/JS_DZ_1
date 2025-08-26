@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript</title>
+</head>
+<body>
+<script>
+
+var isCorrect = false;
+while (!isCorrect) {
+    var fio = prompt("Введіть ваше ПІБ:");
+    var gender = prompt("Введіть вашу стать:");
+    var age = prompt("Введіть ваш вік:");
+    var email = prompt("Введіть ваш e-mail:");
+    var info = "ФІО: " + fio + "\nСтать: " + gender + "\nВік: " + age + "\nE-mail: " + email + "\n\nВсе вірно?";
+    isCorrect = confirm(info);
+}
+alert("Дякуємо за надану інформацію!");
+
+
+var ticket = prompt("Введіть номер трамвайного квитка (6 цифр):");
+var sum1 = Number(ticket[0]) + Number(ticket[1]) + Number(ticket[2]);
+var sum2 = Number(ticket[3]) + Number(ticket[4]) + Number(ticket[5]);
+if (sum1 == sum2) {
+    alert("Вітаємо! Ваш квиток щасливий!");
+} else {
+    alert("На жаль, квиток не щасливий.");
+}
+
+
+alert("Загадайте число від 0 до 100.");
+var min = 0;
+var max = 100;
+while (true) {
+    var mid = Math.floor((min + max) / 2);
+    var answer = prompt("Ваше число більше, менше чи дорівнює " + mid + "? (>, <, =)");
+    if (answer == "=") {
+        alert("Я вгадав! Це " + mid);
+        break;
+    } else if (answer == ">") {
+        min = mid + 1;
+    } else if (answer == "<") {
+        max = mid - 1;
+    } else {
+        alert("Введіть тільки >, < або =");
+    }
+}
+</script>
+</body>
+</html>
